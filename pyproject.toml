@@ -1,0 +1,13 @@
+[project]
+name = "socialmedia-monorepo"
+version = "0.1.0"
+description = "Monorepo for social media analysis, updates, and publishing."
+requires-python = ">=3.11"
+dependencies = [
+    "claude-agent-sdk",
+    "requests",
+    "anyio",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["apps"]
